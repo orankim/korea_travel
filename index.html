@@ -1,0 +1,2955 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="대한민국 반값여행(지역사랑 휴가지원) 가이드 - 강진, 제천 등 인구감소지역 여행 경비 50% 환급 조건, 신청 기간, 관광 명소, 먹거리 및 기념품 정보 제공.">
+    <title>대한민국 반값여행 가이드 | 스마트한 국내 여행 경비 지원</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <style>
+/* -------------------------------------------------------------
+ * 대한민국 반값여행 가이드 - Premium Custom CSS Stylesheet
+ * ------------------------------------------------------------- */
+
+/* Custom Font Definition & CSS Variables */
+:root {
+    /* Color Tokens (Default: Light Mode) */
+    --primary-color: #3b82f6;
+    --primary-hover: #2563eb;
+    --accent-color: #f97316;
+    --accent-hover: #ea580c;
+    --accent-glow: rgba(249, 115, 22, 0.15);
+    
+    --bg-main: #f8fafc;
+    --bg-header: rgba(255, 255, 255, 0.8);
+    --bg-card: #ffffff;
+    --bg-sidebar: #f1f5f9;
+    --bg-input: #ffffff;
+    
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-light: #64748b;
+    --text-on-accent: #ffffff;
+    
+    --border-color: rgba(148, 163, 184, 0.2);
+    --border-focus: #3b82f6;
+    
+    --glass-bg: rgba(255, 255, 255, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.3);
+    
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 16px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 10px 10px -5px rgba(15, 23, 42, 0.04);
+    --shadow-glow: 0 0 20px rgba(249, 115, 22, 0.2);
+
+    --border-radius-sm: 8px;
+    --border-radius-md: 16px;
+    --border-radius-lg: 24px;
+    
+    --font-sans: 'Noto Sans KR', 'Outfit', sans-serif;
+    --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark Mode Color Tokens */
+[data-theme="dark"] {
+    --bg-main: #090d16;
+    --bg-header: rgba(15, 23, 42, 0.8);
+    --bg-card: #131b2e;
+    --bg-sidebar: #0f172a;
+    --bg-input: #1e293b;
+    
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-light: #94a3b8;
+    
+    --border-color: rgba(255, 255, 255, 0.08);
+    --border-focus: #60a5fa;
+    
+    --glass-bg: rgba(15, 23, 42, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.05);
+    
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+    --shadow-glow: 0 0 25px rgba(249, 115, 22, 0.35);
+}
+
+/* Reset & Accessibility Styles */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+    transition: background-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--accent-color);
+    color: var(--text-on-accent);
+    padding: 8px 16px;
+    z-index: 1000;
+    transition: top var(--transition-fast);
+    text-decoration: none;
+    border-bottom-right-radius: var(--border-radius-sm);
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Layout Utilities */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Header & Navigation Styling */
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: var(--bg-header);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.logo-icon {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+    animation: bounce 3s infinite;
+}
+
+.logo-text span {
+    color: var(--primary-color);
+    font-weight: 900;
+}
+
+.main-nav {
+    display: flex;
+}
+
+.nav-list {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    position: relative;
+    padding: 8px 0;
+    transition: color var(--transition-fast);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-color);
+    transition: width var(--transition-fast);
+}
+
+.nav-link:hover {
+    color: var(--accent-color);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.theme-btn {
+    background: none;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.theme-btn:hover {
+    background-color: var(--border-color);
+    color: var(--accent-color);
+}
+
+/* Button Component Styling */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+    border: none;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #f97316 100%);
+    color: var(--text-on-accent);
+    box-shadow: 0 4px 6px -1px rgba(249, 115, 22, 0.2), 0 2px 4px -1px rgba(249, 115, 22, 0.1);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #ea580c 0%, #f97316 100%);
+    box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3), 0 4px 6px -2px rgba(249, 115, 22, 0.05);
+}
+
+.btn-secondary {
+    background-color: var(--bg-sidebar);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--border-color);
+}
+
+.btn-block {
+    display: flex;
+    width: 100%;
+}
+
+/* Hero Section Styling */
+.hero-section {
+    position: relative;
+    padding: 160px 0 100px;
+    color: #ffffff;
+    overflow: hidden;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+    transform: scale(1.02);
+    transition: transform 10s ease-out;
+}
+
+.hero-section:hover .hero-bg {
+    transform: scale(1.05);
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: 800px;
+}
+
+.hero-badge {
+    background: rgba(249, 115, 22, 0.2);
+    border: 1px solid rgba(249, 115, 22, 0.4);
+    color: #ffedd5;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    backdrop-filter: blur(4px);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+}
+
+.hero-title .highlight {
+    background: linear-gradient(120deg, #ffedd5 0%, var(--accent-color) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 300;
+    margin-bottom: 8px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Stats Section Styling */
+.stats-section {
+    padding: 30px 0;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    z-index: 10;
+    margin-top: -40px;
+    border-radius: var(--border-radius-md) var(--border-radius-md) 0 0;
+    box-shadow: var(--shadow-md);
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    border-right: 1px solid var(--border-color);
+}
+
+.stat-card:last-child {
+    border-right: none;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    background-color: var(--accent-glow);
+    color: var(--accent-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-num {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+/* General Section Headers */
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+/* Region Guide - Tabs Navigation Styling */
+.region-guide-section {
+    padding: 80px 0;
+}
+
+.tabs-container {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 40px;
+    background-color: var(--bg-sidebar);
+    padding: 8px;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 12px 28px;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.tab-btn:hover {
+    color: var(--text-primary);
+}
+
+.tab-btn.active {
+    background-color: var(--bg-card);
+    color: var(--accent-color);
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-1px);
+}
+
+.tab-badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background-color: var(--border-color);
+    color: var(--text-light);
+    font-weight: 700;
+}
+
+.tab-badge.hot {
+    background-color: #fecaca;
+    color: #ef4444;
+}
+
+/* Tab Panels Content Styling */
+.tab-content {
+    position: relative;
+}
+
+.tab-panel {
+    display: none;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity var(--transition-smooth), transform var(--transition-smooth);
+}
+
+.tab-panel.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.panel-layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.panel-layout.single-column {
+    grid-template-columns: 1fr;
+}
+
+/* Sidebar Info Box Styling */
+.info-box {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 28px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.info-item {
+    display: flex;
+    gap: 16px;
+}
+
+.info-icon {
+    font-size: 1.25rem;
+    color: var(--accent-color);
+    margin-top: 2px;
+}
+
+.info-text h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.info-text p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.info-text ul {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info-text li {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    position: relative;
+    padding-left: 14px;
+}
+
+.info-text li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.info-text strong {
+    color: var(--text-primary);
+}
+
+.highlight-date {
+    color: var(--accent-color) !important;
+    font-weight: 700;
+}
+
+.caution-tag {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-light);
+    margin-top: 4px;
+}
+
+/* Panel Main Content Area Styling */
+.panel-main {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.panel-section-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+.panel-section-title i {
+    color: var(--accent-color);
+}
+
+.section-divider {
+    margin-top: 16px;
+}
+
+/* Attraction Cards Grid Styling */
+.attractions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.attraction-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.attraction-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.card-img {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.attraction-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background-color: var(--accent-color);
+    color: var(--text-on-accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+}
+
+.card-body p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Magazine Food & Souvenir Cards */
+.food-souvenir-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.magazine-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 24px;
+    position: relative;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: border-color var(--transition-smooth), background-color var(--transition-smooth);
+}
+
+.magazine-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    border-top-left-radius: var(--border-radius-md);
+    border-bottom-left-radius: var(--border-radius-md);
+}
+
+.magazine-card.food::before {
+    background-color: #10b981; /* Green border for Food */
+}
+
+.magazine-card.souvenir::before {
+    background-color: var(--accent-color); /* Orange border for souvenirs */
+}
+
+.magazine-tag {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.food .magazine-tag {
+    color: #10b981;
+}
+
+.souvenir .magazine-tag {
+    color: var(--accent-color);
+}
+
+.magazine-content h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.accent-text {
+    color: var(--accent-color);
+}
+
+.magazine-content p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.recommend-place {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    color: var(--text-light);
+    font-weight: 500;
+    background-color: var(--bg-sidebar);
+    padding: 6px 12px;
+    border-radius: var(--border-radius-sm);
+    width: fit-content;
+    transition: background-color var(--transition-smooth);
+}
+
+/* Campaign Intro Details (General Info tab) */
+.campaign-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.intro-visual {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 32px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.intro-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.intro-visual h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.intro-visual p {
+    max-width: 800px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.grid-2col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 32px;
+}
+
+.general-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.general-card h4 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-primary);
+}
+
+.general-card h4 i {
+    color: var(--primary-color);
+}
+
+.regions-list-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    font-size: 0.85rem;
+    background-color: var(--bg-sidebar);
+    color: var(--text-secondary);
+    padding: 6px 14px;
+    border-radius: 50px;
+    border: 1px solid var(--border-color);
+    font-weight: 500;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+.chip.highlight-chip {
+    background-color: var(--accent-glow);
+    color: var(--accent-color);
+    border-color: rgba(249, 115, 22, 0.25);
+    font-weight: 600;
+}
+
+.desc-text {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.step-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.step-list li {
+    display: flex;
+    gap: 16px;
+}
+
+.step-num {
+    width: 28px;
+    height: 28px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.step-desc strong {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.step-desc p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+/* Calculator Section Styling */
+.calculator-section {
+    padding: 80px 0;
+    background-color: var(--bg-sidebar);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.calc-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: stretch;
+}
+
+.calc-form-container {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 36px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.form-group {
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row .col {
+    flex: 1;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+label i {
+    color: var(--primary-color);
+}
+
+.form-control {
+    width: 100%;
+    height: 48px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    padding: 0 16px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--border-focus);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Custom Toggle Switch styling */
+.toggle-switch-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 48px;
+}
+
+.toggle-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 24px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--border-color);
+    transition: .3s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 4px;
+    bottom: 4px;
+    background-color: #ffffff;
+    transition: .3s;
+}
+
+input:checked + .slider {
+    background-color: var(--accent-color);
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px var(--accent-color);
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+.input-with-unit {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-unit .form-control {
+    padding-right: 48px;
+}
+
+.input-unit {
+    position: absolute;
+    right: 16px;
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.help-text {
+    font-size: 0.75rem;
+    color: var(--text-light);
+}
+
+/* Calculator Results Box (Glassmorphic) */
+.calc-result-container {
+    background-color: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: var(--border-radius-md);
+    padding: 36px;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: box-shadow var(--transition-smooth), background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+/* Active result calculation glow style */
+.calc-result-container.calc-active {
+    box-shadow: var(--shadow-glow);
+    border-color: rgba(249, 115, 22, 0.3);
+}
+
+.result-header {
+    margin-bottom: 24px;
+}
+
+.result-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    background-color: var(--accent-glow);
+    color: var(--accent-color);
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.result-header h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.result-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.result-label {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.result-val {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.highlight-total {
+    color: var(--text-primary);
+}
+
+.result-divider {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 8px 0;
+}
+
+.highlight-row {
+    background-color: rgba(249, 115, 22, 0.05);
+    padding: 12px;
+    border-radius: var(--border-radius-sm);
+    border: 1px dashed rgba(249, 115, 22, 0.2);
+}
+
+.highlight-refund {
+    font-size: 1.75rem;
+    font-weight: 900;
+    color: var(--accent-color);
+}
+
+.text-bold {
+    font-weight: 800;
+}
+
+.result-footer {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.result-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.result-checklist li {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    position: relative;
+    padding-left: 14px;
+}
+
+.result-checklist li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-weight: bold;
+}
+
+/* Tips & Union Campaign Section Styling */
+.tips-section {
+    padding: 80px 0;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.tips-card {
+    border-radius: var(--border-radius-md);
+    padding: 36px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: background-color var(--transition-smooth);
+}
+
+.tips-card.warning {
+    background-color: rgba(239, 68, 68, 0.03);
+    border: 1px solid rgba(239, 68, 68, 0.15);
+}
+
+[data-theme="dark"] .tips-card.warning {
+    background-color: rgba(239, 68, 68, 0.05);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.tips-card.highlight {
+    background-color: rgba(59, 130, 246, 0.03);
+    border: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+[data-theme="dark"] .tips-card.highlight {
+    background-color: rgba(59, 130, 246, 0.05);
+    border: 1px solid rgba(59, 130, 246, 0.25);
+}
+
+.card-icon {
+    font-size: 2.25rem;
+    margin-bottom: 4px;
+}
+
+.warning .card-icon {
+    color: #ef4444;
+}
+
+.highlight .card-icon {
+    color: var(--primary-color);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.tips-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tips-list li {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    position: relative;
+    padding-left: 18px;
+}
+
+.tips-list li::before {
+    content: '!';
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 14px;
+    height: 14px;
+    background-color: #ef4444;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.65rem;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Footer Section Styling */
+.main-footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 60px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.footer-brand i {
+    color: var(--accent-color);
+}
+
+.footer-info {
+    font-size: 0.82rem;
+    max-width: 900px;
+    line-height: 1.7;
+    color: #64748b;
+}
+
+.copyright {
+    font-size: 0.78rem;
+    color: #475569;
+}
+
+/* Keyframes Animations */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+/* -------------------------------------------------------------
+ * Regional Explorer Component Styling
+ * ------------------------------------------------------------- */
+.explorer-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 32px;
+    align-items: stretch;
+    margin-bottom: 36px;
+}
+
+.explorer-selector-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.explorer-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.explorer-select-group {
+    margin-top: 8px;
+}
+
+/* Button style chips for interactivity */
+button.chip {
+    background-color: var(--bg-sidebar);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+    user-select: none;
+}
+
+button.chip:hover {
+    background-color: var(--border-color);
+    color: var(--text-primary);
+    transform: translateY(-1px);
+}
+
+button.chip:active {
+    transform: translateY(1px);
+}
+
+button.chip.active {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--text-on-accent);
+    font-weight: 600;
+    box-shadow: 0 4px 6px -1px rgba(249, 115, 22, 0.2);
+}
+
+button.chip.highlight-chip {
+    border-color: rgba(249, 115, 22, 0.3);
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+button.chip.highlight-chip.active {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: var(--text-on-accent);
+}
+
+.explorer-details-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    padding: 32px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: background-color var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+/* Active animation state for detail card content switch */
+.explorer-details-card.fade-active {
+    animation: fadeInHalf var(--transition-smooth) forwards;
+}
+
+@keyframes fadeInHalf {
+    from {
+        opacity: 0.7;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.explorer-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+}
+
+#exp-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.exp-badge {
+    font-size: 0.75rem;
+    background-color: var(--accent-glow);
+    color: var(--accent-color);
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-weight: 700;
+}
+
+.explorer-details-body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-grow: 1;
+    margin-bottom: 24px;
+}
+
+.detail-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.detail-lbl {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.detail-lbl i {
+    color: var(--accent-color);
+}
+
+.detail-val {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.detail-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.detail-section h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.detail-section h4 i {
+    color: var(--primary-color);
+}
+
+.detail-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.detail-list li {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    position: relative;
+    padding-left: 14px;
+    line-height: 1.5;
+}
+
+.detail-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.detail-list strong {
+    color: var(--text-primary);
+}
+
+/* Full Width and Horizontal Steps styling */
+.full-width {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+.horiz-steps {
+    display: flex;
+    flex-direction: row !important;
+    gap: 24px !important;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.horiz-steps li {
+    flex: 1;
+    display: flex;
+    gap: 12px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 992px) {
+    html {
+        font-size: 15px;
+    }
+    
+    .panel-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .explorer-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    .horiz-steps {
+        flex-direction: column !important;
+        gap: 16px !important;
+    }
+    
+    .calc-wrapper {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        display: none; /* simple hidden layout for mobile nav in this single page */
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .grid-2col {
+        grid-template-columns: 1fr;
+    }
+    
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-container {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .stat-card {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 16px;
+    }
+    
+    .stat-card:nth-child(even) {
+        border-left: 1px solid var(--border-color);
+        padding-left: 24px;
+    }
+    
+    .stat-card:nth-child(3), .stat-card:nth-child(4) {
+        border-bottom: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .stat-card:nth-child(even) {
+        border-left: none;
+        padding-left: 16px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .tabs-container {
+        flex-direction: column;
+        width: 100%;
+        max-width: none;
+    }
+    
+    .tab-btn {
+        justify-content: center;
+    }
+}
+
+</style>
+</head>
+<body>
+    <!-- Accessibility Navigation -->
+    <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <i class="fa-solid fa-map-location-dot logo-icon"></i>
+                <span class="logo-text">KOREA <span>반값여행</span></span>
+            </a>
+            <nav class="main-nav" aria-label="메인 메뉴">
+                <ul class="nav-list">
+                    <li><a href="#region-guide-section" class="nav-link">지역별 가이드</a></li>
+                    <li><a href="#calculator-section" class="nav-link">환급 계산기</a></li>
+                    <li><a href="#tips-section" class="nav-link">여행 꿀팁</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="테마 전환 (다크/라이트 모드)">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section class="hero-section" aria-label="메인 소개">
+            <div class="hero-bg" style="background-image: linear-gradient(rgba(10, 15, 30, 0.65), rgba(10, 15, 30, 0.85)), url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop');"></div>
+            <div class="container hero-container">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-tag"></i> 여행 경비 최대 50% 환급!
+                </div>
+                <h1 class="hero-title">대한민국 구석구석<br><span class="highlight">반값으로 떠나는 여행</span></h1>
+                <p class="hero-subtitle">
+                    대한민국의 아름다운 인구감소지역을 여행하고,<br>
+                    사용한 여행 경비의 최대 50%를 지역 상품권으로 환급받으세요.
+                </p>
+                <div class="hero-actions">
+                    <a href="#region-guide-section" class="btn btn-primary" id="btn-hero-explore">
+                        <i class="fa-solid fa-compass"></i> 추천 여행지 보기
+                    </a>
+                    <a href="#calculator-section" class="btn btn-secondary" id="btn-hero-calc">
+                        <i class="fa-solid fa-calculator"></i> 환급액 계산하기
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section" aria-label="캠페인 핵심 수치">
+            <div class="container stats-container">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-percent"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-num">50%</span>
+                        <span class="stat-label">기본 환급 비율</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-num">70%</span>
+                        <span class="stat-label">청년 1인 특별 환급 (일부)</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-coins"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-num">최대 20만원</span>
+                        <span class="stat-label">팀당 최대 환급 한도</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-map-pin"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-num">16개</span>
+                        <span class="stat-label">참여 인구감소지역</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Region Guide & Details Section -->
+        <section class="region-guide-section" id="region-guide-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">지역별 반값여행 핵심 가이드</h2>
+                    <p class="section-subtitle">원하시는 지역을 선택하여 상세 신청 일정, 환급 조건 및 코스를 확인하세요.</p>
+                </div>
+
+                <!-- Region Select Tabs -->
+                <div class="tabs-container" role="tablist" aria-label="지역 정보 탭">
+                    <button class="tab-btn active" id="tab-gangjin" role="tab" aria-selected="true" aria-controls="panel-gangjin">
+                        <span class="tab-badge hot">HOT</span>
+                        <span class="tab-title">전남 강진군</span>
+                    </button>
+                    <button class="tab-btn" id="tab-jecheon" role="tab" aria-selected="false" aria-controls="panel-jecheon">
+                        <span class="tab-badge">인기</span>
+                        <span class="tab-title">충북 제천시</span>
+                    </button>
+                    <button class="tab-btn" id="tab-general" role="tab" aria-selected="false" aria-controls="panel-general">
+                        <span class="tab-badge">공통</span>
+                        <span class="tab-title">전국 16개 지역 정보</span>
+                    </button>
+                </div>
+
+                <!-- Tab Panels -->
+                <div class="tab-content">
+                    
+                    <!-- 1. GANGJIN PANEL -->
+                    <div class="tab-panel active" id="panel-gangjin" role="tabpanel" aria-labelledby="tab-gangjin">
+                        <div class="panel-layout">
+                            <div class="panel-sidebar">
+                                <div class="info-box">
+                                    <div class="info-item">
+                                        <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                        <div class="info-text">
+                                            <h3>여행지</h3>
+                                            <p>전라남도 강진군 전역</p>
+                                            <span class="caution-tag">*완도, 해남, 영암, 장흥 거주자 제외</span>
+                                        </div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                                        <div class="info-text">
+                                            <h3>신청 기간</h3>
+                                            <p class="highlight-date">2026. 06. 10(수) ~ 08. 31(일)</p>
+                                            <span class="caution-tag">*여행 최소 1일 전까지 사전 신청 필수</span>
+                                        </div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                                        <div class="info-text">
+                                            <h3>환급 조건</h3>
+                                            <ul>
+                                                <li>사용 금액의 <strong>50%</strong> 지원 (개인 최대 10만 원, 2인 이상 팀 최대 20만 원)</li>
+                                                <li><strong>청년 특별지원:</strong> 70% 지원 (최대 14만 원) *만 19~39세 1인 여행객</li>
+                                                <li>관내 <strong>관광지 2개소 이상 방문</strong> 및 인증샷 촬영 필수</li>
+                                                <li><strong>모바일 강진사랑상품권(Chak)</strong> 결제 건만 인정 (일반카드/현금 불가, 숙박업소만 예외 인정)</li>
+                                                <li>여행 종료 후 7일 이내 신청 필수</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <a href="https://www.gangjintour.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" id="btn-gangjin-link">
+                                        <i class="fa-solid fa-external-link"></i> 강진 반값여행 공식 신청 사이트
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="panel-main">
+                                <h3 class="panel-section-title"><i class="fa-solid fa-camera"></i> 강진의 가볼 만한 대표 관광지</h3>
+                                <div class="attractions-grid">
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1608976402339-d6c2408f52d6?q=80&w=600&auto=format&fit=crop');">
+                                            <span class="attraction-badge">강력 추천</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h4>가우도 (출렁다리 & 모노레일)</h4>
+                                            <p>강진만의 보석 같은 섬으로, 해안선을 따라 조성된 생태 탐방로와 출렁다리를 걸을 수 있으며 짚트랙과 모노레일 등 짜릿한 액티비티도 제공합니다.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&w=600&auto=format&fit=crop');"></div>
+                                        <div class="card-body">
+                                            <h4>다산초당 & 백련사</h4>
+                                            <p>다산 정약용 선생이 18년의 유배 기간 중 10여 년 동안 머물며 학문을 완성한 곳입니다. 다산초당에서 백련사로 이어지는 고요한 오솔길과 동백 숲이 일품입니다.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?q=80&w=600&auto=format&fit=crop');"></div>
+                                        <div class="card-body">
+                                            <h4>사의재 & 영랑생가</h4>
+                                            <p>'네 가지를 올바르게 하는 방'이라는 뜻의 사의재와 한국 서정시의 대가 김영랑 시인의 생가는 문학과 역사의 정취를 그대로 전해줍니다.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop');"></div>
+                                        <div class="card-body">
+                                            <h4>고려청자박물관</h4>
+                                            <p>강진은 고려시대 청자 생산의 중심지였습니다. 화려하고 아름다운 비색 고려청자의 진품을 관람하고 물레 성형 체험을 통해 자신만의 도자기를 빚어볼 수 있습니다.</p>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <h3 class="panel-section-title section-divider"><i class="fa-solid fa-utensils"></i> 강진의 추천 맛집 & 기념품</h3>
+                                <div class="food-souvenir-grid">
+                                    <div class="magazine-card food">
+                                        <div class="magazine-tag">추천 먹거리</div>
+                                        <div class="magazine-content">
+                                            <h4>한상 부러지는 궁극의 맛, <span class="accent-text">강진 한정식</span></h4>
+                                            <p>강진은 청정 바다와 기름진 평야가 어우러져 한정식이 전국적으로 유명합니다. 회, 육회, 갈비찜, 전복, 홍어삼합 등 육해공을 망라한 40여 가지의 푸짐한 찬이 임금님 수랏상처럼 차려집니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-store"></i> 추천: 강진읍 오감통 시장 주변 한정식 골목</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="magazine-card souvenir">
+                                        <div class="magazine-tag">인기 기념품</div>
+                                        <div class="magazine-content">
+                                            <h4>역사를 담은 달콤함, <span class="accent-text">강진책빵</span></h4>
+                                            <p>다산 정약용 선생의 실학 서적 형상으로 만든 수제 만주입니다. 강진산 쌀귀리와 무농약 밀로 구워내 건강하고 고소하며, 팥, 유자, 녹차 등 다양한 필링이 가득 차 있어 부모님 선물용으로 매우 인기가 높습니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-gift"></i> 추천: 영랑생가 근처 오프라인 매장 및 온라인 몰</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="magazine-card food">
+                                        <div class="magazine-tag">제철 수산물</div>
+                                        <div class="magazine-content">
+                                            <h4>주말마다 펼쳐지는 미식 축제, <span class="accent-text">마량놀토수산시장</span></h4>
+                                            <p>미항(美港) 마량항에서 매주 토요일 열리는 수산시장으로 신선한 활어회, 낙지, 전복 등을 저렴한 가격에 맛볼 수 있습니다. 바다를 보며 음악 공연과 함께 먹는 회 맛은 강진 여행의 정점입니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-clock"></i> 팁: 토요일 점심부터 일몰 시까지 운영</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="magazine-card souvenir">
+                                        <div class="magazine-tag">명품 특산물</div>
+                                        <div class="magazine-content">
+                                            <h4>슈퍼푸드의 고장, <span class="accent-text">강진 쌀귀리</span></h4>
+                                            <p>전국 쌀귀리 생산량의 선두를 달리는 강진의 쌀귀리는 식이섬유가 풍부하고 톡톡 터지는 식감이 일품입니다. 미립질 귀리 가루, 귀리 쉐이크, 표고버섯 등 '초록믿음' 직거래 매장 및 쇼핑몰에서 저렴하게 구매할 수 있습니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-leaf"></i> 구매: 강진 초록믿음 직거래 지원센터</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. JECHEON PANEL -->
+                    <div class="tab-panel" id="panel-jecheon" role="tabpanel" aria-labelledby="tab-jecheon">
+                        <div class="panel-layout">
+                            <div class="panel-sidebar">
+                                <div class="info-box">
+                                    <div class="info-item">
+                                        <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                        <div class="info-text">
+                                            <h3>여행지</h3>
+                                            <p>충청북도 제천시 전역</p>
+                                            <span class="caution-tag">*원주, 영월, 충주, 단양, 문경 거주자 제외</span>
+                                        </div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                                        <div class="info-text">
+                                            <h3>신청 기간</h3>
+                                            <p class="highlight-date">2026년 상반기 진행 중</p>
+                                            <span class="caution-tag">*예산 소진 시 조기 종료되므로 신청 서두르세요</span>
+                                            <span class="caution-tag">*여행 최소 2일 전 사전 신청 필수</span>
+                                        </div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                                        <div class="info-text">
+                                            <h3>환급 조건</h3>
+                                            <ul>
+                                                <li>사용 금액의 <strong>50%</strong> 환급 지원</li>
+                                                <li><strong>환급 한도:</strong> 1인 최대 10만 원, 2인 이상 팀 최대 20만 원 (가족단위 특별 신청 시 최대 50만 원까지 우대)</li>
+                                                <li>관내 식비, 숙박비, 체험비 등 실소비 영수증 증빙 필수 (주유소, 부동산 등 일부 업종 제외)</li>
+                                                <li>환급금은 <strong>모바일 제천화폐 '모아(Moa)'</strong>로 지급</li>
+                                                <li>여행 종료 후 14일 이내 정산 필수</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <a href="https://www.jecheon.go.kr" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" id="btn-jecheon-link">
+                                        <i class="fa-solid fa-external-link"></i> 제천 반값여행 공식 신청 사이트
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="panel-main">
+                                <h3 class="panel-section-title"><i class="fa-solid fa-camera"></i> 제천의 가볼 만한 대표 관광지</h3>
+                                <div class="attractions-grid">
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=600&auto=format&fit=crop');">
+                                            <span class="attraction-badge">역사 명소</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h4>의림지와 제림</h4>
+                                            <p>삼한시대에 축조된 우리나라 대표적인 수리 시설로, 푸른 소나무 숲(제림)과 용추폭포 유리전망대, 호수를 가로지르는 산책로가 수려하게 어우러진 휴식처입니다.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=600&auto=format&fit=crop');"></div>
+                                        <div class="card-body">
+                                            <h4>청풍호반케이블카</h4>
+                                            <p>청풍면 물태리에서 비봉산 정상(531m)까지 2.3km를 케이블카를 타고 이동하며 내륙의 바다라고 불리는 청풍호와 주변 산자락의 파노라마 뷰를 감상할 수 있습니다.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=600&auto=format&fit=crop');"></div>
+                                        <div class="card-body">
+                                            <h4>청풍문화재단지 & 옥순봉 출렁다리</h4>
+                                            <p>충주댐 건설로 수몰될 뻔한 문화재들을 복원해 둔 문화재단지와, 명승 옥순봉 아래 청풍호반 위를 걷는 스릴 만점의 222m 출렁다리는 제천의 인기 액티비티입니다.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="attraction-card">
+                                        <div class="card-img" style="background-image: linear-gradient(transparent 60%, rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600&auto=format&fit=crop');"></div>
+                                        <div class="card-body">
+                                            <h4>포레스트 리솜 (해브나인 힐링스파)</h4>
+                                            <p>울창한 원시림 속에 위치한 친환경 리조트로, 야외 밸리스파, 마운틴뷰 인피니티 풀, 스톤스파 등 자연의 정취를 온몸으로 느끼며 여독을 풀기에 최적의 장소입니다.</p>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <h3 class="panel-section-title section-divider"><i class="fa-solid fa-utensils"></i> 제천의 추천 맛집 & 기념품</h3>
+                                <div class="food-souvenir-grid">
+                                    <div class="magazine-card food">
+                                        <div class="magazine-tag">약채락 맛집</div>
+                                        <div class="magazine-content">
+                                            <h4>자연을 담은 보약 한 상, <span class="accent-text">한방 약초 밥상</span></h4>
+                                            <p>제천은 조선시대 3대 약령시 중 하나로 약초로 유명합니다. 제천의 한방 브랜드인 '약채락(藥菜樂)' 전문점에서 황기, 당귀 등 몸에 좋은 약초와 신선한 산나물이 한 가득 나오는 건강한 밥상을 맛볼 수 있습니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-heart-pulse"></i> 특징: 항산화 및 면역력 강화 기능성 식단</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="magazine-card souvenir">
+                                        <div class="magazine-tag">명품 도넛</div>
+                                        <div class="magazine-content">
+                                            <h4>60년 전통의 손맛, <span class="accent-text">덩실분식 찹쌀떡</span></h4>
+                                            <p>제천 덩실분식은 오랜 역사를 자랑하는 노포로 전통 방식 그대로 찹쌀떡과 도넛을 빚어냅니다. 방부제 없이 국산 팥을 가마솥에 삶아 적당한 단맛과 쫀득함이 일품이라 아침부터 긴 줄을 서야 구매할 수 있습니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-store"></i> 팁: 당일 제조 당일 판매, 조기 품절 주의</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="magazine-card food">
+                                        <div class="magazine-tag">대표 스낵</div>
+                                        <div class="magazine-content">
+                                            <h4>화끈하고 중독적인 맛, <span class="accent-text">제천 빨간오뎅</span></h4>
+                                            <p>제천 중앙시장에서 유래한 특산 먹거리로, 꼬치에 꿴 얇은 오뎅에 매콤달콤한 고추장 비법 양념을 입혀 파를 듬뿍 뿌려 먹습니다. 저렴하면서도 땀이 날 만큼 얼큰해 제천 여행 중 빼놓을 수 없는 영혼의 간식입니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-pepper-hot"></i> 구매: 제천 내고향빨간오뎅 등 재래시장 분식집</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="magazine-card souvenir">
+                                        <div class="magazine-tag">건강 특산품</div>
+                                        <div class="magazine-content">
+                                            <h4>제천 한방 바이오 쇼핑몰, <span class="accent-text">제천몰 한방 특산품</span></h4>
+                                            <p>제천시가 보증하고 제천한방바이오진흥재단이 위탁 운영하는 쇼핑몰로, 고품질 황기, 약초 티백, 황기 막걸리, 한방 화장품 등 믿을 수 있는 웰빙 제품들을 한자리에서 다양하게 쇼핑할 수 있습니다.</p>
+                                            <span class="recommend-place"><i class="fa-solid fa-shopping-bag"></i> 웹사이트: 제천몰 온라인 또는 오프라인 전시장</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. GENERAL PANEL -->
+                    <div class="tab-panel" id="panel-general" role="tabpanel" aria-labelledby="tab-general">
+                        <div class="panel-layout single-column">
+                            <div class="campaign-intro">
+                                <div class="intro-visual">
+                                    <i class="fa-solid fa-circle-info intro-icon"></i>
+                                    <h3>대한민국 반값여행(지역사랑 휴가지원)이란?</h3>
+                                    <p>인구감소로 위기를 겪고 있는 지방 도시의 관광 소비를 촉진하기 위해 행정안전부와 문화체육관광부가 협력하여 시행하는 캠페인입니다. 여행객에게는 50% 수준의 큰 폭의 환급 혜택을 제공하고, 환급금은 해당 지역의 모바일 지역사랑상품권으로 지급하여 지역 상권에 재투자되도록 선순환 구조를 설계했습니다.</p>
+                                </div>
+
+                                <!-- Regional Explorer Section -->
+                                <div class="explorer-container">
+                                    <div class="explorer-selector-card">
+                                        <h4><i class="fa-solid fa-map"></i> 탐색할 지자체 선택</h4>
+                                        <p class="explorer-desc">아래의 지역 태그(칩)를 클릭하거나 드롭다운을 통해 지자체를 선택하시면 세부 관광지와 신청 정보를 실시간으로 확인하실 수 있습니다.</p>
+                                        
+                                        <div class="form-group explorer-select-group">
+                                            <select id="explorer-region-select" class="form-control" aria-label="탐색할 지자체 선택">
+                                                <option value="pyeongchang" selected>강원 평창군</option>
+                                                <option value="yeongwol">강원 영월군</option>
+                                                <option value="hoengseong">강원 횡성군</option>
+                                                <option value="jecheon">충북 제천시</option>
+                                                <option value="gochang">전북 고창군</option>
+                                                <option value="gangjin">전남 강진군</option>
+                                                <option value="yeonggwang">전남 영광군</option>
+                                                <option value="haenam">전남 해남군</option>
+                                                <option value="goheung">전남 고흥군</option>
+                                                <option value="wando">전남 완도군</option>
+                                                <option value="yeongam">전남 영암군</option>
+                                                <option value="miryang">경남 밀양시</option>
+                                                <option value="hadong">경남 하동군</option>
+                                                <option value="hapcheon">경남 합천군</option>
+                                                <option value="geochang">경남 거창군</option>
+                                                <option value="namhae">경남 남해군</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="regions-list-chips" id="explorer-chips-container">
+                                            <button type="button" class="chip active" data-region="pyeongchang">강원 평창</button>
+                                            <button type="button" class="chip" data-region="yeongwol">강원 영월</button>
+                                            <button type="button" class="chip" data-region="hoengseong">강원 횡성</button>
+                                            <button type="button" class="chip highlight-chip" data-region="jecheon">충북 제천</button>
+                                            <button type="button" class="chip" data-region="gochang">전북 고창</button>
+                                            <button type="button" class="chip highlight-chip" data-region="gangjin">전남 강진</button>
+                                            <button type="button" class="chip" data-region="yeonggwang">전남 영광</button>
+                                            <button type="button" class="chip" data-region="haenam">전남 해남</button>
+                                            <button type="button" class="chip" data-region="goheung">전남 고흥</button>
+                                            <button type="button" class="chip" data-region="wando">전남 완도</button>
+                                            <button type="button" class="chip" data-region="yeongam">전남 영암</button>
+                                            <button type="button" class="chip" data-region="miryang">경남 밀양</button>
+                                            <button type="button" class="chip" data-region="hadong">경남 하동</button>
+                                            <button type="button" class="chip" data-region="hapcheon">경남 합천</button>
+                                            <button type="button" class="chip" data-region="geochang">경남 거창</button>
+                                            <button type="button" class="chip" data-region="namhae">경남 남해</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Dynamic Explorer Details Card -->
+                                    <div class="explorer-details-card" id="explorer-details-box">
+                                        <div class="explorer-details-header">
+                                            <h3 id="exp-title">강원 평창군 반값여행</h3>
+                                            <span class="exp-badge" id="exp-badge">강원권</span>
+                                        </div>
+                                        <div class="explorer-details-body">
+                                            <div class="detail-row">
+                                                <span class="detail-lbl"><i class="fa-solid fa-calendar-check"></i> 신청 기간</span>
+                                                <span class="detail-val" id="exp-period">2026년 상반기 진행 중 (예산 소진 시 조기 마감)</span>
+                                            </div>
+                                            <div class="detail-row">
+                                                <span class="detail-lbl"><i class="fa-solid fa-coins"></i> 환급 수단 및 조건</span>
+                                                <span class="detail-val" id="exp-method">모바일 평창사랑상품권 (지출 50% 환급, 최대 10만/팀20만)</span>
+                                            </div>
+                                            
+                                            <div class="detail-section">
+                                                <h4><i class="fa-solid fa-camera"></i> 대표 관광지</h4>
+                                                <ul class="detail-list" id="exp-attractions">
+                                                    <li><strong>대관령 양떼목장:</strong> 푸른 초원과 귀여운 양들이 있는 평창의 대표 힐링 코스</li>
+                                                    <li><strong>오대산 월정사 전나무숲길:</strong> 천년 고찰 월정사 입구의 울창한 전나무 숲 산책로</li>
+                                                    <li><strong>발왕산 기 스카이워크:</strong> 케이블카를 타고 해발 1,458m 정상에서 즐기는 아찔한 전망</li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="detail-section">
+                                                <h4><i class="fa-solid fa-utensils"></i> 추천 먹거리 / 기념품</h4>
+                                                <ul class="detail-list" id="exp-foods">
+                                                    <li><strong>추천 먹거리:</strong> 쫄깃하고 담백한 황태구이, 메밀전병, 고소한 대관령 한우</li>
+                                                    <li><strong>추천 기념품:</strong> 봉평 전통 메밀가루, 평창 라벤더 에센셜 오일 및 허브 제품</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="explorer-details-footer">
+                                            <a href="https://korean.visitkorea.or.kr" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="exp-link">
+                                                <i class="fa-solid fa-external-link"></i> 평창 반값여행 신청 사이트 바로가기
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Common Application Steps (Full Width) -->
+                                <div class="general-card full-width">
+                                    <h4><i class="fa-solid fa-shoe-prints"></i> 반값여행 공통 환급 신청 절차</h4>
+                                    <ol class="step-list horiz-steps">
+                                        <li>
+                                            <span class="step-num">1</span>
+                                            <div class="step-desc">
+                                                <strong>여행 사전 신청 (최소 1~2일 전)</strong>
+                                                <p>지자체별 전용 홈페이지 또는 대한민국 구석구석 링크를 통해 인적사항 및 여행일정 사전 신청 후 승인 완료</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="step-num">2</span>
+                                            <div class="step-desc">
+                                                <strong>지역 소비 및 관광지 방문</strong>
+                                                <p>지정 관광지(2개소 이상) 방문하여 인증 사진 촬영, 관내 가맹 상점에서 결제(지정 모바일 화폐 등 사용)</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="step-num">3</span>
+                                            <div class="step-desc">
+                                                <strong>정산 신청 및 환급 완료</strong>
+                                                <p>여행 종료 후 명시된 기한 내(7일~14일) 증빙 서류를 첨부해 홈페이지 신청. 확인 후 모바일 지역 상품권 환급</p>
+                                            </div>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Calculator Section -->
+        <section class="calculator-section" id="calculator-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fa-solid fa-calculator"></i> 반값여행 환급액 시뮬레이터</h2>
+                    <p class="section-subtitle">여행 예정지와 소비할 예상 금액을 입력하여 실시간 환급 혜택과 수단을 확인해보세요.</p>
+                </div>
+
+                <div class="calc-wrapper">
+                    <!-- Calculator Inputs -->
+                    <div class="calc-form-container">
+                        <form id="refund-calc-form" onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <label for="calc-region"><i class="fa-solid fa-map-location"></i> 여행 지역 선택</label>
+                                <select id="calc-region" class="form-control" required>
+                                    <option value="gangjin" selected>전남 강진군 (청년 우대)</option>
+                                    <option value="jecheon">충북 제천시 (가족 특별지원)</option>
+                                    <option value="general">전국 기타 지역 (일반 50% 표준)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col">
+                                    <label for="calc-travelers"><i class="fa-solid fa-users"></i> 여행 팀 구성원 수</label>
+                                    <select id="calc-travelers" class="form-control">
+                                        <option value="1" selected>1인 여행</option>
+                                        <option value="2">2인 이상 팀 (가족/동반자)</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group col" id="youth-group">
+                                    <label for="calc-is-youth"><i class="fa-solid fa-user-graduate"></i> 청년 우대 대상 여부</label>
+                                    <div class="toggle-switch-wrapper">
+                                        <span class="toggle-label">일반</span>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" id="calc-is-youth">
+                                            <span class="slider round"></span>
+                                        </label>
+                                        <span class="toggle-label">청년 (만19~39세)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="calc-expense"><i class="fa-solid fa-won-sign"></i> 예상 소비 금액 (KRW)</label>
+                                <div class="input-with-unit">
+                                    <input type="number" id="calc-expense" class="form-control" placeholder="예: 250,000" min="1000" step="1000" value="200000" required>
+                                    <span class="input-unit">원</span>
+                                </div>
+                                <span class="help-text">식비, 숙박비, 관광 체험비 등 예상 사용 총합</span>
+                            </div>
+
+                            <button type="button" id="btn-calculate" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-coins"></i> 예상 환급 혜택 계산하기
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Calculator Results (Glassmorphic Card) -->
+                    <div class="calc-result-container" id="calc-result-box">
+                        <div class="result-header">
+                            <span class="result-badge"><i class="fa-solid fa-sparkles"></i> 실시간 시뮬레이션 결과</span>
+                            <h3 id="result-region-title">전남 강진군 여행 시</h3>
+                        </div>
+                        <div class="result-body">
+                            <div class="result-row">
+                                <span class="result-label">총 예상 소비액</span>
+                                <span class="result-val highlight-total" id="result-total-expense">200,000원</span>
+                            </div>
+                            <div class="result-row">
+                                <span class="result-label">환급 적용 비율</span>
+                                <span class="result-val" id="result-refund-rate">50%</span>
+                            </div>
+                            
+                            <hr class="result-divider">
+
+                            <div class="result-row highlight-row">
+                                <span class="result-label accent-text"><i class="fa-solid fa-gift"></i> 예상 환급액</span>
+                                <span class="result-val highlight-refund" id="result-refund-amount">100,000원</span>
+                            </div>
+
+                            <div class="result-row">
+                                <span class="result-label">환급 지급 수단</span>
+                                <span class="result-val text-bold" id="result-refund-method">모바일 강진사랑상품권 (Chak 앱)</span>
+                            </div>
+                        </div>
+                        <div class="result-footer">
+                            <h4 class="footer-title"><i class="fa-solid fa-list-check"></i> 필수 정산 서류 및 조건:</h4>
+                            <ul class="result-checklist" id="result-checklist-items">
+                                <li>강진군 관내 지정 관광지 2개소 이상 방문 및 본인 얼굴 식별 가능 인증 사진</li>
+                                <li>지역 상품권 앱(Chak) 결제 내역 확인서 (숙박은 종이 영수증 예외 허용)</li>
+                                <li>여행 종료 후 7일 이내에 강진 반값여행 홈페이지에 신청 완료</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Tips & Union Campaign Section -->
+        <section class="tips-section" id="tips-section">
+            <div class="container tips-container">
+                <div class="tips-card warning">
+                    <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3 class="card-title">이것만은 꼭! 반값여행 주의사항</h3>
+                    <ul class="tips-list">
+                        <li><strong>사전 신청은 필수:</strong> 여행 최소 1~2일 전에 사전 등록을 하지 않고 다녀온 여행은 환급되지 않습니다.</li>
+                        <li><strong>거주자 제한 확인:</strong> 여행지 관내 주민이나 인근 접경지역 주민(예: 강진 여행 시 해남·완도·영암·장흥 주민)은 대상에서 제외될 수 있습니다.</li>
+                        <li><strong>지정 결제 수단 사용:</strong> 종이 영수증이나 일반 카드 영수증은 지자체마다 불인정하는 경우가 많습니다. 강진(모바일 Chak), 제천(모바일 모아) 등 지정 모바일 화폐 앱을 통한 결제를 생활화하세요.</li>
+                        <li><strong>예산 소진 여부:</strong> 지자체 예산이 소진되면 공고된 종료 기한보다 조기 마감될 수 있습니다. 출발 전 공지사항을 반드시 새로고침 하세요.</li>
+                    </ul>
+                </div>
+
+                <div class="tips-card highlight">
+                    <div class="card-icon"><i class="fa-solid fa-stars"></i></div>
+                    <h3 class="card-title">2026 숙박세일 페스타와 꿀조합!</h3>
+                    <p class="card-text">
+                        2026년 6월 11일부터 7월 31일까지 문화체육관광부에서 진행하는 <strong>'대한민국 숙박세일 페스타'</strong>와 중복 연계가 가능합니다!
+                    </p>
+                    <p class="card-text">
+                        전용 앱에서 숙박 할인 쿠폰(2만 원~5만 원 권)을 발급받아 할인된 숙박비를 결제하고, 해당 영수증을 지역 '반값여행' 정산 증빙으로 제출하면 추가 50% 페이백을 받을 수 있습니다. 여행 비용을 최대로 아낄 수 있는 가장 스마트한 조합입니다.
+                    </p>
+                    <a href="https://korean.visitkorea.or.kr" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block">
+                        <i class="fa-solid fa-arrow-right"></i> 숙박세일 페스타 안내 바로가기
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <span>대한민국 반값여행 스마트 종합 포털</span>
+            </div>
+            <p class="footer-info">
+                본 웹페이지는 대한민국 인구감소지역 살리기 프로젝트의 일환인 '지역사랑 휴가지원 사업(반값여행)' 정보를 가공하여 제작한 포털 안내 페이지입니다. 지자체의 사정에 따라 수시로 조건이 변동될 수 있으므로, 출발 전 공식 지자체 누리집을 통해 실시간 공지를 최종 확인해 주시기 바랍니다.
+            </p>
+            <p class="copyright">
+                &copy; 2026 대한민국 반값여행 정보 포털. All Rights Reserved. Designed for premium travel experience.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Core Javascript -->
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+    initTheme();
+    initTabs();
+    initCalculator();
+    initExplorer();
+    initSmoothScroll();
+});
+
+/* ==========================================
+ * 1. Theme Toggle (Light / Dark Mode)
+ * ========================================== */
+function initTheme() {
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = themeToggleBtn.querySelector('i');
+    
+    // Check saved theme or preference
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    updateThemeIcon(savedTheme);
+
+    themeToggleBtn.addEventListener('click', () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        document.documentElement.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+        updateThemeIcon(newTheme);
+        
+        // Simple click micro-animation
+        themeToggleBtn.style.transform = 'scale(0.9)';
+        setTimeout(() => themeToggleBtn.style.transform = 'none', 100);
+    });
+
+    function updateThemeIcon(theme) {
+        if (theme === 'dark') {
+            themeIcon.className = 'fa-solid fa-sun';
+            themeIcon.style.color = '#eab308'; // Amber sun color
+        } else {
+            themeIcon.className = 'fa-solid fa-moon';
+            themeIcon.style.color = '';
+        }
+    }
+}
+
+/* ==========================================
+ * 2. Tab Navigation Control
+ * ========================================== */
+function initTabs() {
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const targetId = btn.getAttribute('aria-controls');
+            
+            // Remove active status from all buttons & panels
+            tabBtns.forEach(b => {
+                b.classList.remove('active');
+                b.setAttribute('aria-selected', 'false');
+            });
+            tabPanels.forEach(p => {
+                p.classList.remove('active');
+            });
+
+            // Set active status on current button & panel
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+            
+            const activePanel = document.getElementById(targetId);
+            activePanel.classList.add('active');
+
+            // Synchronize with Calculator select option
+            const calcRegionSelect = document.getElementById('calc-region');
+            if (btn.id === 'tab-gangjin') {
+                calcRegionSelect.value = 'gangjin';
+            } else if (btn.id === 'tab-jecheon') {
+                calcRegionSelect.value = 'jecheon';
+            } else if (btn.id === 'tab-general') {
+                calcRegionSelect.value = 'general';
+            }
+            // Trigger recalculation check and youth toggle visibility
+            handleRegionChange(calcRegionSelect.value);
+        });
+    });
+}
+
+/* ==========================================
+ * 3. Interactive Refund Calculator Logic
+ * ========================================== */
+function initCalculator() {
+    const calcRegion = document.getElementById('calc-region');
+    const calcTravelers = document.getElementById('calc-travelers');
+    const calcIsYouth = document.getElementById('calc-is-youth');
+    const calcExpense = document.getElementById('calc-expense');
+    const btnCalculate = document.getElementById('btn-calculate');
+    const youthGroup = document.getElementById('youth-group');
+
+    // Handle initial state
+    handleRegionChange(calcRegion.value);
+
+    // Watch region changes to show/hide youth option (only Gangjin supports 70% youth refund in 2026)
+    calcRegion.addEventListener('change', (e) => {
+        handleRegionChange(e.target.value);
+        // Automatically sync active tab
+        syncTabWithRegion(e.target.value);
+    });
+
+    // Handle calculate button trigger
+    btnCalculate.addEventListener('click', calculateRefund);
+
+    // Dynamic calculate on input updates for live-feel
+    calcExpense.addEventListener('input', calculateRefund);
+    calcTravelers.addEventListener('change', calculateRefund);
+    calcIsYouth.addEventListener('change', calculateRefund);
+}
+
+// Show/Hide youth checkbox depending on region select
+function handleRegionChange(regionValue) {
+    const youthGroup = document.getElementById('youth-group');
+    if (regionValue === 'gangjin') {
+        youthGroup.style.display = 'block';
+    } else {
+        youthGroup.style.display = 'none';
+        document.getElementById('calc-is-youth').checked = false;
+    }
+    calculateRefund();
+}
+
+// Sync current tab with region dropdown selection
+function syncTabWithRegion(regionValue) {
+    const tabGangjin = document.getElementById('tab-gangjin');
+    const tabJecheon = document.getElementById('tab-jecheon');
+    const tabGeneral = document.getElementById('tab-general');
+
+    const triggerClick = (tab) => {
+        // We temporarily disable tab panel synchronization in click to avoid loops
+        const activeClass = 'active';
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.classList.remove(activeClass);
+            btn.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.remove(activeClass));
+
+        tab.classList.add(activeClass);
+        tab.setAttribute('aria-selected', 'true');
+        const panelId = tab.getAttribute('aria-controls');
+        document.getElementById(panelId).classList.add(activeClass);
+    };
+
+    if (regionValue === 'gangjin') {
+        triggerClick(tabGangjin);
+    } else if (regionValue === 'jecheon') {
+        triggerClick(tabJecheon);
+    } else {
+        triggerClick(tabGeneral);
+    }
+}
+
+// Main calculation engine
+function calculateRefund() {
+    const region = document.getElementById('calc-region').value;
+    const travelers = parseInt(document.getElementById('calc-travelers').value) || 1;
+    const isYouth = document.getElementById('calc-is-youth').checked;
+    const expenseInput = document.getElementById('calc-expense');
+    
+    let expense = parseInt(expenseInput.value) || 0;
+    if (expense < 0) {
+        expense = 0;
+        expenseInput.value = 0;
+    }
+
+    let refundRate = 0.50; // default 50%
+    let maxLimit = 100000; // default 100,000 KRW
+    let refundMethod = '';
+    let regionTitle = '';
+    let checklistHtml = '';
+
+    // Region rulesets
+    if (region === 'gangjin') {
+        regionTitle = '전남 강진군 여행 시';
+        refundMethod = '모바일 강진사랑상품권 (Chak 앱)';
+        
+        if (travelers === 1) {
+            if (isYouth) {
+                refundRate = 0.70; // Youth 70%
+                maxLimit = 140000;  // 70% of 200,000 is 140,000
+            } else {
+                refundRate = 0.50;
+                maxLimit = 100000;
+            }
+        } else {
+            // Team (2+ people)
+            refundRate = 0.50;
+            maxLimit = 200000; // Team max 200,000
+        }
+
+        checklistHtml = `
+            <li>강진군 관내 지정 관광지 2개소 이상 방문 및 본인 얼굴 식별 가능 인증 사진</li>
+            <li>지역 상품권 앱(Chak) 결제 내역 확인서 (숙박은 종이 영수증 예외 허용)</li>
+            <li>완도, 해남, 영암, 장흥 거주자는 환급 대상에서 제외</li>
+            <li>여행 종료 후 7일 이내에 강진 반값여행 홈페이지에 신청 완료</li>
+        `;
+
+    } else if (region === 'jecheon') {
+        regionTitle = '충북 제천시 여행 시';
+        refundMethod = "모바일 제천화폐 '모아' (Moa)";
+        
+        refundRate = 0.50;
+        if (travelers === 1) {
+            maxLimit = 100000;
+        } else {
+            maxLimit = 200000;
+        }
+
+        checklistHtml = `
+            <li>제천 관내 소비 실영수증 증빙 필수 (식비, 숙박비, 관광 체험비 등)</li>
+            <li>원주, 영월, 충주, 단양, 문경 거주자는 환급 대상에서 제외</li>
+            <li>여행 종료 후 14일 이내 제천 반값여행 홈페이지에 정산 신청</li>
+            <li>예산 상황 및 정책에 따라 가족 단위(최대 5인) 신청 시 최대 50만 원까지 우대 가능</li>
+        `;
+
+    } else {
+        regionTitle = '전국 기타 인구감소지역 여행 시';
+        refundMethod = '해당 지자체 모바일 지역사랑상품권';
+        
+        refundRate = 0.50;
+        if (travelers === 1) {
+            maxLimit = 100000;
+        } else {
+            maxLimit = 200000;
+        }
+
+        checklistHtml = `
+            <li>여행 최소 1~2일 전 해당 지자체 반값여행 홈페이지 사전 신청 필수</li>
+            <li>지정 관광지 방문 인증(인증샷 등) 및 관내 소비 영수증 수집</li>
+            <li>해당 지자체 주민 및 접경 인접지역 거주자는 환급 대상에서 제외될 수 있음</li>
+            <li>지정된 기한(여행 후 보통 7~14일) 내 증빙 첨부하여 정산 신청</li>
+        `;
+    }
+
+    // Calculations
+    const calculatedRefund = Math.min(expense * refundRate, maxLimit);
+    
+    // UI Display updates
+    document.getElementById('result-region-title').textContent = regionTitle;
+    document.getElementById('result-total-expense').textContent = expense.toLocaleString() + '원';
+    document.getElementById('result-refund-rate').textContent = (refundRate * 100) + '%';
+    document.getElementById('result-refund-amount').textContent = Math.round(calculatedRefund).toLocaleString() + '원';
+    document.getElementById('result-refund-method').textContent = refundMethod;
+    document.getElementById('result-checklist-items').innerHTML = checklistHtml;
+
+    // Trigger feedback glow effect
+    const resultBox = document.getElementById('calc-result-box');
+    resultBox.classList.add('calc-active');
+    setTimeout(() => {
+        resultBox.classList.remove('calc-active');
+    }, 400);
+}
+
+/* ==========================================
+ * 4. General Smooth Scroll Utilities
+ * ========================================== */
+function initSmoothScroll() {
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                const headerOffset = 80;
+                const elementPosition = targetElement.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+}
+
+/* ==========================================
+ * 5. Regional Explorer Directory & Database
+ * ========================================== */
+const regionsData = {
+    pyeongchang: {
+        title: "강원 평창군 반값여행",
+        badge: "강원권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 평창사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>대관령 양떼목장:</strong> 푸른 초원과 귀여운 양들이 있는 평창의 대표 힐링 코스",
+            "<strong>오대산 월정사 전나무숲길:</strong> 천년 고찰 월정사 입구의 울창한 전나무 숲 산책로",
+            "<strong>발왕산 기 스카이워크:</strong> 케이블카를 타고 해발 1,458m 정상에서 즐기는 아찔한 전망"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 쫄깃하고 담백한 황태구이, 메밀전병, 고소한 대관령 한우",
+            "<strong>추천 기념품:</strong> 봉평 전통 메밀가루, 평창 라벤더 에센셜 오일 및 허브 제품"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    yeongwol: {
+        title: "강원 영월군 반값여행",
+        badge: "강원권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 영월사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>선암마을 한반도지형:</strong> 삼면이 바다로 둘러싸인 한반도를 빼닮은 신비로운 절경",
+            "<strong>별마로천문대:</strong> 봉래산 정상에서 영월 읍내의 야경과 별빛을 관측하는 낭만 코스",
+            "<strong>청령포:</strong> 단종의 유배지로 서글픈 역사와 울창한 송림이 어우러진 섬 아닌 섬"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 구수한 곤드레밥 정식, 매콤한 영월 닭강정, 수수부꾸미/전병",
+            "<strong>추천 기념품:</strong> 청정 영월 고사리/나물 세트, 당도 높은 영월 포도"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    hoengseong: {
+        title: "강원 횡성군 반값여행",
+        badge: "강원권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 횡성사랑카드 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>횡성호수길 (5구역):</strong> 호수를 따라 물그림자를 감상하며 걷는 평탄하고 아름다운 산책로",
+            "<strong>안흥찐빵마을:</strong> 전통 가마솥 방식으로 팥소를 직접 끓여 빚는 찐빵의 원조 골목",
+            "<strong>국립횡성숲체원:</strong> 울창한 잣나무 숲속에서 즐기는 다양한 산림 교육/치유 프로그램"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 대한민국 최고 명품 횡성 한우구이, 뜨끈한 한우 우거지탕",
+            "<strong>추천 기념품:</strong> 횡성 한우 육포, 자연산 횡성 더덕 및 더덕 가공품"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    jecheon: {
+        title: "충북 제천시 반값여행",
+        badge: "충북권",
+        period: "2026년 상반기 진행 중 (사전 신청 필수, 여행 2일 전까지)",
+        method: "모바일 제천화폐 '모아' (지출 50% 환급, 최대 10만/팀20만, 가족 우대시 최대 50만)",
+        attractions: [
+            "<strong>의림지와 제림:</strong> 삼한시대 축조된 호수로 소나무 숲과 용추폭포 유리전망대가 유명",
+            "<strong>청풍호반케이블카:</strong> 비봉산 정상에서 그림 같은 청풍호 다도해 풍경을 감상하는 코스",
+            "<strong>옥순봉 출렁다리:</strong> 명승 옥순봉 아래 청풍호반 위를 걷는 스릴 만점 다리"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 한방 약초로 우려낸 한방 약초 밥상, 매콤달콤한 재래시장 빨간오뎅",
+            "<strong>추천 기념품:</strong> 덩실분식 전통 찹쌀떡과 도넛, 제천몰 고품질 황기 및 약초 가공품"
+        ],
+        link: "https://www.jecheon.go.kr"
+    },
+    gochang: {
+        title: "전북 고창군 반값여행",
+        badge: "전북권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 고창사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>고창읍성:</strong> 자연석으로 축조된 조선시대 성곽으로 성밟기 놀이와 울창한 대숲이 일품",
+            "<strong>선운사:</strong> 봄 동백, 가을 상사화와 단풍이 절경을 이루는 도솔산의 유서 깊은 고찰",
+            "<strong>고인돌유적지 & 학원농장:</strong> 세계문화유산인 고인돌 군락지와 광활한 청보리밭/메밀밭"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 숯불에 구워 고소한 풍천장어구이, 시원한 바지락칼국수",
+            "<strong>추천 기념품:</strong> 무농약 고창 복분자주 및 복분자 즙, 달콤한 고창 황토 수박"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    gangjin: {
+        title: "전남 강진군 반값여행",
+        badge: "전남권",
+        period: "2026. 06. 10(수) ~ 08. 31(일) (사전 신청 필수, 여행 1일 전까지)",
+        method: "모바일 강진사랑상품권 Chak (지출 50% 환급, 개인10만/팀20만, 청년 70% 최대 14만)",
+        attractions: [
+            "<strong>가우도:</strong> 강진만의 푸른 보석 같은 섬으로 출렁다리, 짚트랙, 모노레일이 어우러진 명소",
+            "<strong>다산초당 & 백련사:</strong> 다산 정약용 유배지와 동백림 오솔길로 이어지는 학문과 사색의 길",
+            "<strong>영랑생가 & 사의재:</strong> 김영랑 시인의 생가와 다산이 강진에 처음 머물렀던 주막집"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 40여 가지 상다리가 휘어지는 강진 한정식, 마량놀토수산시장 제철 회",
+            "<strong>추천 기념품:</strong> 쌀귀리로 빚은 촉촉한 강진책빵, 고려청자 전시장 기념 도자기"
+        ],
+        link: "https://www.gangjintour.com"
+    },
+    yeonggwang: {
+        title: "전남 영광군 반값여행",
+        badge: "전남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 영광사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>백수해안도로:</strong> 한국의 아름다운 길 100선에 빛나는 해안 드라이브 코스와 노을 정원",
+            "<strong>불갑사:</strong> 전국 최대 규모의 꽃무릇(상사화) 군락지를 품은 천년 역사 고찰",
+            "<strong>칠산타워:</strong> 전남 최고 높이의 전망 타워로 서해바다의 비경과 대교를 한눈에 조망"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 굴비정식(조기구이, 찌개, 보리굴비), 매콤하고 개운한 백합죽",
+            "<strong>추천 기념품:</strong> 향긋하고 쫄깃한 영광 모싯잎 송편, 명품 육백년 전통 천일염"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    haenam: {
+        title: "전남 해남군 반값여행",
+        badge: "전남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 해남사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>땅끝마을전망대:</strong> 한반도의 최남단 상징탑으로 갈두산 정상에서 탁 트인 다도해 관람",
+            "<strong>대흥사:</strong> 두륜산 자락에 위치한 유네스코 고찰로 수려한 계곡과 숲터널 산책로",
+            "<strong>우수영국민관광지:</strong> 이순신 장군의 명량대첩 전승지로 울돌목 회오리 바다와 케이블카"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 해남 닭코스요리(닭육회, 주물럭, 백숙, 닭죽), 해남 삼치회",
+            "<strong>추천 기념품:</strong> 해남 고구마 타르트 및 꿀고구마빵, 땅끝 햇빛 천일염"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    goheung: {
+        title: "전남 고흥군 반값여행",
+        badge: "전남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 고흥사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>나로우주센터 우주과학관:</strong> 한국 최초의 우주발사체 나로호 발사 현장과 우주 과학 체험관",
+            "<strong>연홍도:</strong> 섬 전체가 야외 미술관이자 아기자기한 골목 벽화로 꾸며진 예술의 섬",
+            "<strong>거금도 생태공원 & 거금대교:</strong> 바다 위에 뜬 복층 대교와 해안 생태 숲길 산책로"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 겨울 보양식 삼치회, 구수한 숯불 장어구이, 전어구이/무침",
+            "<strong>추천 기념품:</strong> 고향의 향을 담은 고흥 유자청 및 유자빵, 고흥 석류 액기스"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    wando: {
+        title: "전남 완도군 반값여행",
+        badge: "전남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 완도사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>완도타워:</strong> 모노레일을 타고 다도해 일출공원을 올라 완도항과 제주도까지 바라보는 전망",
+            "<strong>정도리 구계등:</strong> 파도에 쓸리며 신비로운 소리를 내는 아홉 계단 자갈 해변",
+            "<strong>청산도 슬로길:</strong> 유채꽃으로 가득 차오르는 아시아 최초의 슬로시티"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 영양 가득 전복 코스 요리(회, 구이, 죽), 해조류 비빔밥",
+            "<strong>추천 기념품:</strong> 청정 바다 완도산 건어물(김, 미역, 다시마), 완도 명물 전복빵"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    yeongam: {
+        title: "전남 영암군 반값여행",
+        badge: "전남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 영암사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>월출산 기찬랜드:</strong> 월출산 계곡물을 끌어와 만든 천연 자연 풀장과 기건강 센터",
+            "<strong>왕인박사유적지:</strong> 일본 아스카 문화의 시조가 된 왕인 박사의 탄생지와 학문 전파 역사 기념비",
+            "<strong>월출산 국립공원 구름다리:</strong> 해발 120m 높이의 지상 허공에 설치된 아찔한 현수교"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 독천 낙지거리 갈낙탕(갈비+낙지), 매콤한 낙지 호롱구이",
+            "<strong>추천 기념품:</strong> 당도 높은 영암 무화과 잼 및 영암 무화과 양과자"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    miryang: {
+        title: "경남 밀양시 반값여행",
+        badge: "경남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 밀양사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>영남루:</strong> 밀양강 벽강 절벽 위에 우뚝 솟은 삼대 명루 중 하나이자 야경 명소",
+            "<strong>위양지:</strong> 연못 가운데 완재정과 봄날 흰 이팝나무 꽃이 아름답게 조화되는 포토 스폿",
+            "<strong>만어사 & 트윈터널:</strong> 종소리가 나는 돌들과 화려한 LED 조명 터널"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 맑고 시원한 육수의 밀양 돼지국밥, 달콤하고 쫀득한 대추빵",
+            "<strong>추천 기념품:</strong> 전국 제일의 당도를 자랑하는 얼음골 사과 및 건사과 칩"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    hadong: {
+        title: "경남 하동군 반값여행",
+        badge: "경남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 하동사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>화개장터:</strong> 영호남의 화합 장터이자 섬진강 변 대표 5일장 전통시장",
+            "<strong>쌍계사 십리벚꽃길:</strong> 양옆의 고목 벚나무들이 터널을 이룬 봄철 최고 인기 드라이브 길",
+            "<strong>삼성궁 (청학동):</strong> 에메랄드빛 호수와 옛 소도 돌성들이 어우러진 신비로운 풍경"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 시원하고 개운한 재첩국, 구수한 참게탕 및 은어 회/구이",
+            "<strong>추천 기념품:</strong> 임금님께 진상하던 하동 야생 녹차 잎 및 수제 대봉감 곶감"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    hapcheon: {
+        title: "경남 합천군 반값여행",
+        badge: "경남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 합천사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>해인사와 장경판전:</strong> 팔만대장경판을 소장한 민족의 유산이자 유네스코 기록유산",
+            "<strong>합천영상테마파크:</strong> 대규모 시대극 촬영 세트장 및 청와대 실물 모형 체험관",
+            "<strong>황매산 군립공원:</strong> 봄의 선홍빛 철쭉 군락과 가을의 은빛 억새 물결이 장관인 등산로"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 깊고 깔끔한 합천 황토한우 구이, 산사 주변 고소한 산채비빔밥 정식",
+            "<strong>추천 기념품:</strong> 밤껍질로 가루를 내어 빚은 쫀득한 합천 율피떡, 황매산 둥굴레 차"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    geochang: {
+        title: "경남 거창군 반값여행",
+        badge: "경남권",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 거창사랑상품권 (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>거창 Y자형 출렁다리:</strong> 우두산 절벽을 세 방향으로 이은 국내 유일 독특한 산악 다리",
+            "<strong>수승대:</strong> 명승 거북바위와 울창한 숲, 계곡물이 흐르는 자연 휴양림 골짜기",
+            "<strong>거창창포원:</strong> 대규모 친환경 생태 창포 정원으로 사계절 꽃놀이가 가능한 수변공원"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 지리산 인근 민물고기로 얼큰하게 끓인 어탕국수, 청정 거창 한우 애우",
+            "<strong>추천 기념품:</strong> 당도 높은 거창 아삭 사과, 거창 특산 벌꿀로 빚은 사과꿀빵"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    },
+    namhae: {
+        title: "경남 남해군 반값여행",
+        badge: "남해안",
+        period: "2026년 상반기 진행 중 (예산 소진 시 조기 마감)",
+        method: "모바일 남해화폐 '화전' (지출 50% 환급, 최대 10만/팀20만)",
+        attractions: [
+            "<strong>독일마을:</strong> 붉은 지붕 and 이국적인 독일 양식 주택들이 모여 펼쳐진 이색 관광 마을",
+            "<strong>다랭이마을:</strong> 남해 바다 절벽가에 계단식으로 일군 논들이 어우러진 평화로운 어촌",
+            "<strong>금산 보리암:</strong> 깎아지른 절벽에 기대어 탁 트인 남해 바다 일출을 조망하는 절"
+        ],
+        foods: [
+            "<strong>추천 먹거리:</strong> 멸치를 매콤하게 졸여 쌈밥으로 즐기는 멸치쌈밥 정식, 신선한 남해 물회",
+            "<strong>추천 기념품:</strong> 달콤하고 쫀득한 남해 유자카스텔라, 구운 남해 흑마늘 빵"
+        ],
+        link: "https://korean.visitkorea.or.kr"
+    }
+};
+
+function initExplorer() {
+    const explorerSelect = document.getElementById('explorer-region-select');
+    const explorerChipsContainer = document.getElementById('explorer-chips-container');
+    const explorerChips = explorerChipsContainer.querySelectorAll('.chip');
+    
+    const expDetailsBox = document.getElementById('explorer-details-box');
+    const expTitle = document.getElementById('exp-title');
+    const expBadge = document.getElementById('exp-badge');
+    const expPeriod = document.getElementById('exp-period');
+    const expMethod = document.getElementById('exp-method');
+    const expAttractions = document.getElementById('exp-attractions');
+    const expFoods = document.getElementById('exp-foods');
+    const expLink = document.getElementById('exp-link');
+
+    // Function to render details
+    function renderRegionDetails(regionKey) {
+        const data = regionsData[regionKey];
+        if (!data) return;
+
+        // Apply fade class for smooth transition animation
+        expDetailsBox.classList.remove('fade-active');
+        void expDetailsBox.offsetWidth; // Trigger reflow to restart animation
+        expDetailsBox.classList.add('fade-active');
+
+        // Update elements
+        expTitle.textContent = data.title;
+        expBadge.textContent = data.badge;
+        expPeriod.textContent = data.period;
+        expMethod.textContent = data.method;
+
+        // Update attractions list
+        let attractionsHtml = '';
+        data.attractions.forEach(attr => {
+            // Replace markdown bold ** to <strong> tags in runtime safely
+            const htmlText = attr.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            attractionsHtml += `<li>${htmlText}</li>`;
+        });
+        expAttractions.innerHTML = attractionsHtml;
+
+        // Update foods list
+        let foodsHtml = '';
+        data.foods.forEach(food => {
+            const htmlText = food.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            foodsHtml += `<li>${htmlText}</li>`;
+        });
+        expFoods.innerHTML = foodsHtml;
+
+        // Update link
+        expLink.href = data.link;
+        const regionCleanName = data.title.replace(' 반값여행', '');
+        expLink.innerHTML = `<i class="fa-solid fa-external-link"></i> ${regionCleanName} 신청 사이트 바로가기`;
+    }
+
+    // Dropdown change listener
+    explorerSelect.addEventListener('change', (e) => {
+        const selectedValue = e.target.value;
+        renderRegionDetails(selectedValue);
+        
+        // Sync active chip
+        explorerChips.forEach(chip => {
+            if (chip.getAttribute('data-region') === selectedValue) {
+                chip.classList.add('active');
+            } else {
+                chip.classList.remove('active');
+            }
+        });
+    });
+
+    // Chip click listeners
+    explorerChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+            const regionKey = chip.getAttribute('data-region');
+            
+            // Sync dropdown
+            explorerSelect.value = regionKey;
+            
+            // Render
+            renderRegionDetails(regionKey);
+
+            // Set active class
+            explorerChips.forEach(c => c.classList.remove('active'));
+            chip.classList.add('active');
+        });
+    });
+
+    // Initial load default Pyeongchang
+    renderRegionDetails('pyeongchang');
+}
+
+</script>
+</body>
+</html>
+
